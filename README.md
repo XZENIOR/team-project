@@ -6,11 +6,12 @@
 
 |Участник       |Роль       |Вариант|Файлы                    |Пункты меню|
 |---------------|-----------|-------|-------------------------|-----------|
-|Прозоров И.П.  |техлид     |18     |prozorov.h, prozorov.cpp |в процессе |
-|Еремин Н.О.    |разработчик|7      |yeremin.h, yeremin.cpp   |в процессе |
-|Савицкий С.В.  |разработчик|21     |savitsky.h, savitsky.cpp |в процессе |
+|Прозоров И.П.  |техлид     |18     |prozorov.h, prozorov.cpp |1-2        |
+|Савицкий С.В.  |разработчик|21     |savitsky.h, savitsky.cpp |3-5        |
+|Еремин Н.О.    |разработчик|7      |eremin.h, eremin.cpp     |6-7        |
+
 
 ## Сборка и запуск
 
-    g++ main.cpp yeremin.cpp savitsky.cpp prozorov.cpp -o app
+    g++ main.cpp prozorov.cpp savitsky.cpp eremin.cpp -o app
     ./app
